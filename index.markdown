@@ -4,3 +4,5 @@
 
 layout: home
 ---
+
+Bienvenido a mi sitio. Aquí publico lo que voy aprendiendo en el curso de Mantenimiento de Sistemas de Información.
